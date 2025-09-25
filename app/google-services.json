@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790911509513",
+    "project_id": "newtictactoe5-a221d",
+    "storage_bucket": "newtictactoe5-a221d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790911509513:android:1f4633944374e6aa1e44d8",
+        "android_client_info": {
+          "package_name": "com.example.newtictactoe5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdpgtwYdHuWcj8AW3urkdL3PLv5710jsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
