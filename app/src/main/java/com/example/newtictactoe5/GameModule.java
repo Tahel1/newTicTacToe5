@@ -1,12 +1,12 @@
 package com.example.newtictactoe5;
 
 public class GameModule {
-    //public static int xwin=0;
-    //public static int owin=1;
+    //public static int xwin = 0;
+    //public static int owin = 1;
 
     public int isWin(Cell[][] arr) {
-        // 0=x win
-        // 1=o win
+        // 0 = x win
+        // 1 = o win
         // 2 = no win
         for (int i = 0; i < 2; i++) {
             for (int k = 0; k < 5; k++) {
@@ -125,9 +125,9 @@ public class GameModule {
 
         }
         if (arr[0][3].getval() ==0 &&
-        arr[1][2].getval()==0 &&
-        arr[2][1].getval()==0 &&
-        arr[3][0].getval()==0){
+                arr[1][2].getval()==0 &&
+                arr[2][1].getval()==0 &&
+                arr[3][0].getval()==0){
             return 0;
         }
         if (arr[1][4].getval() ==0 &&
@@ -148,7 +148,6 @@ public class GameModule {
                 arr[4][1].getval()==1){
             return 1;
         }
-
 
         return 2;
     }
